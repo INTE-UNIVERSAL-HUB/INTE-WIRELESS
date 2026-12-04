@@ -1,0 +1,46 @@
+{
+  "mcpServers": {
+    "inte-core": {
+      "command": "node",
+      "args": [
+        "servers/inte-core.js"
+      ]
+    },
+    "inte-wallet": {
+      "command": "node",
+      "args": [
+        "servers/inte-wallet.js"
+      ]
+    },
+    "inte-marketplace": {
+      "command": "node",
+      "args": [
+        "servers/inte-marketplace.js"
+      ]
+    },
+    "inte-streaming": {
+      "command": "node",
+      "args": [
+        "servers/inte-streaming.js"
+      ]
+    },
+    "inte-bank": {
+      "command": "node",
+      "args": [
+        "servers/inte-bank.js"
+      ]
+    },
+    "inte-github": {
+      "command": "node",
+      "args": [
+        "servers/inte-github.js"
+      ]
+    },
+    "inte-aifma": {
+      "command": "node",
+      "args": [
+        "servers/inte-aifma.js"
+      ]
+    }
+  }
+}
